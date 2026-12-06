@@ -49,5 +49,5 @@ addEventListener('scroll',grow,{passive:true});addEventListener('resize',drawVin
 
 // gallery lightbox
 const lbx=document.getElementById('lightbox');
-document.querySelectorAll('.grid .ph').forEach(p=>p.onclick=()=>{const i=p.querySelector('img');if(i&&lbx){lbx.querySelector('img').src=i.src;lbx.classList.add('open')}});
+document.querySelectorAll('.pol .ph').forEach(p=>p.onclick=()=>{const i=p.querySelector('img');if(i&&lbx){lbx.querySelector('img').src=i.src;lbx.classList.add('open')}});
 if(lbx)lbx.onclick=()=>lbx.classList.remove('open');
